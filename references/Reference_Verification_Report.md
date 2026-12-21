@@ -9,7 +9,7 @@ Scope: the 12 references in the Final Research Report. "Scopus export" means the
 | 3 | Awel & Yitbarek (2022) | Authors, title, journal, vol. 14(1), pp. 56-75, DOI | Scopus export; University of Pretoria repository; EconPapers | Verified |
 | 4 | Danladi et al. (2023) | Authors, year, journal, volume, issue, article number, DOI | Scopus export | Verified against Scopus only |
 | 5 | FDRE (2020) | Author, year, title | FAOLEX official register | Title and year match; cited PDF not opened |
-| 6 | FDRE (2025) | Author, year, title, URL | Cited PMO URL and news sources | Launch supported; whether cited PDF is final text unconfirmed |
+| 6 | FDRE (2025) | Institutional author, title, and official URL | Official Prime Minister's Office-hosted PDF; government announcements corroborate 2025 approval and launch | Official source and document identity located; final controlled-edition/version status remains unconfirmed |
 | 7 | Ferede et al. (2025) | Authors, title, journal, vol. 57, pp. 899-928, DOI | AIS eLibrary publisher citation | Verified at publisher |
 | 8 | Islam & Ferrer (2025) | Authors, title, journal, vol. 20(4), Article 359, DOI | MDPI article page | Verified at publisher |
 | 9 | Lacroze et al. (2023) | Authors, title, journal, vol. 18(1), Article e0279880, DOI | PMC and PLOS ONE; Scopus export | Verified |
@@ -23,5 +23,5 @@ Every in-text citation has a reference and every reference is cited.
 
 ## Unresolved
 
-- Confirm the cited Digital Ethiopia 2030 PDF is the final text.
+- The official PMO-hosted Digital Ethiopia 2030 PDF has been located and its title and institutional provenance checked. Its final controlled-edition/version status remains unconfirmed; do not describe it as a confirmed final edition without further official version evidence.
 - References 4 and 8–9 rest partly on database records; no error was found.
