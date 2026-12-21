@@ -1,0 +1,16 @@
+PRISMA box,Final Report (n),Reconciled from records (n),Record IDs
+Scopus records identified,48.0,"47 distinct rows in log (+1 duplicate, historical)",Original Search 1 export not identifiable; S22 labelled Search 1c; Search 1
+Duplicate removed,1.0,1,S22 (found in Search 1c and Search 1)
+Records screened,47.0,47,all 47 rows of screening_log.csv
+Excluded at title/abstract,29.0,29,S0; S1; S4; S5; S6; S10; S12; S14; S15; S16; S20; S23; S24; S25; S28; S29; E0; E1; E2; E3; E4; E5; E6; E9; E10; E11; E12; E15; E16
+Reports sought (17 marked full text + E13 marked Include at title/abstract),18.0,18,S2; S3; S7; S8; S9; S11; S13; S17; S18; S19; S21; S22; S26; S27; E7; E8; E13; E14
+Not retrieved (Final Report),12.0,12 = 8 still unretrieved + 4 retrieved later,S2; S3; S8; S9; S11; S13; S18; S19 | retrieved later: S7; S17; S21; E14
+Reports assessed (Scopus),6.0,6,S22; S26; S27; E7; E8; E13
+Excluded after full text (Scopus),0.0,0,none
+Other methods: records sought,3.0,3,OM1 Abebe & Lessa; OM2 Lo Prete; OM3 Mugoro & Makhura
+Other methods: not retrieved,1.0,1,OM2 Lo Prete
+Other methods: assessed,2.0,2,OM1; OM3
+Other methods: excluded,1.0,1,OM1 Abebe & Lessa (no relevant measure)
+Studies included,7.0,7,S22; S26; S27; E7; E8; E13 | OM3
+Outside original PRISMA: subsequent retrievals,,4 (separately documented),S7; S17; S21; E14
+Outside original PRISMA: provenance undocumented,,1,OM4 Oyewobi 2022 (provenance undocumented; not counted as included or excluded)
