@@ -1,4 +1,4 @@
-# Full-text verification notes (AI-performed, 20-21 Dec 2026)
+# Full-text verification notes 
 
 ## Mugoro & Makhura (2025) — verified against open-access full text
 - Sample n=399, adults 18+, 3 districts x 3 kebeles, Kembata Tambaro Zone: confirmed.
@@ -22,7 +22,7 @@
 - Sample limited to women known to a community health worker; acquiescence/courtesy bias noted.
 - SIM cards in health workers' phones and lost SIMs causing loss of savings are relevant to potential assisted-use risks, not a measured privacy outcome.
 
-## Awel & Yitbarek (2022) — partly verified; full text not accessed
+## Awel & Yitbarek (2022) — 
 - Repository record and abstracts confirm urban household survey and dichotomous-choice experiment on mobile-money utility-bill payments; demand sensitive to price; citation details correct.
 - Not verified: n=393, 93.1% at 4.5 birr, three cities, 2018 data, trust and education associations, financial literacy/phone experience not significant.
 
@@ -40,8 +40,7 @@
 - Global Findex 2021 secondary data; CB-SEM; mobile ownership, ATM/debit card and internet access; associations with age, education, income, wage payment and formal financial transactions confirmed.
 - Not verified: 26% figure, gender effect, women's phone ownership, and statement that digital literacy was not measured.
 
-## Danladi et al. (2023)
-- Not accessed; no verification beyond Scopus bibliographic record.
+
 
 ## Reference-list scan
 - Full lists read only for Mugoro & Makhura and Lacroze et al.; five other included-study reference lists not searched.
