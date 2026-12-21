@@ -9,7 +9,7 @@
 | S21 | Al Munawaroh & Widuri (2025), J. Theoretical and Applied Information Technology 103(12) 5275-5291 | No | No publisher page or full text found; no DOI in Scopus export | Not obtained; not independently verified |
 | E14 | Abera Timbula & Marvadi (2024), DOI 10.1080/20421338.2023.2250548 | Yes | PDF available | Title, authors, DOI, 521 sampled and 502 usable questionnaires match PDF |
 
-The register states S7, S17 and S21 were read in full in an earlier AI-assisted session. That cannot be audited from the repository. None is in the seven-study synthesis.
+The register records S7, S17 and S21 as retrieved in a prior session, and an earlier AI-assisted session reportedly read them in full. However, no PDFs are present in the repository and the full texts could not be re-accessed during the 21 December 2026 verification. Accordingly, the screening log preserves the historical retrieval entry but marks “Full text verified in this review?” as “No”. Their eligibility cannot be independently confirmed, and none is in the original seven-study synthesis.
 
 ## Original seven included studies
 
