@@ -23,8 +23,8 @@
 - Workbooks: wording and source-check columns updated; counts recalculated with zero arithmetic errors (7 included, 12 not retrieved, 4 subsequent).
 - OM4 (Oyewobi 2022): provenance undocumented; outside the review and not counted in PRISMA.
 - No retrieval cut-off date is documented.
-- S7, S17 and S21 full texts not obtained; outside the synthesis.
-- Twelve references checked; final status of the cited Digital Ethiopia 2030 PDF remains unconfirmed.
+- S7, S17 and S21 remain recorded as previously retrieved in the register, but their PDFs were unavailable and the full texts could not be re-accessed during the 21 Dec 2026 verification. Their “Full text verified in this review?” fields are therefore marked No; all three remain outside the original seven-study synthesis.
+- Twelve references checked. The official PMO-hosted Digital Ethiopia 2030 PDF was located and its title/provenance checked; its final controlled-edition/version status remains unconfirmed.
 
 ## 4. Not verified against full text
 
